@@ -1,0 +1,7 @@
+|>Run
+MemAlloc
+ScreenSize 160k
+set Tertis$Dir adfs::Bananaland.$.Tetris.!Tertis.
+IconSprites <Tertis$Dir>!Sprites
+Wimpslot -min 512k -max 512k
+/adfs::4.$.Tetris.Code.TetrisCode

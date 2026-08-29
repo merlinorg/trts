@@ -1,0 +1,40 @@
+   10 MODE13
+   20 
+   30 GCOL13
+   40 POINT0,0
+   50 
+   60 FORA%=1TO42
+   70  DRAWA%<<4,100*A%/42<<3
+   80 NEXT
+   90 
+  100 GCOL63
+  110 SU=0:P%=0
+  120 POINT0,0
+  130 
+  140 FORA=0TO6
+  150  FORM=0TO4
+  160   SU+=(M+.001)^(5/3)
+  170   DRAWP%<<4,SU<<3
+  180   P%+=1
+  190  NEXT
+  200  SU-=10
+  210 NEXT
+  220 FORA=0TO3
+  230  FORM=0TO1
+  240   SU+=M+A^2
+  250   DRAWP%<<4,SU<<3
+  260   P%+=1
+  270  NEXT
+  280 NEXT
+  290 
+  300 GCOL23
+  310 POINT0,0
+  320 
+  330 FORA%=1TO42
+  340  DRAWA%<<4,FNspd(A%)<<3
+  350 NEXT
+  360 
+  370 END
+  380 
+  390 DEFFNspd(A%)
+  400 =4*(A%^.75)

@@ -1,0 +1,6 @@
+|>!Run
+Set MakeHelp$Dir <Obey$Dir>
+OpenWin Make Tertis !Help File
+ScorPress <MakeHelp$Dir>.Orig.!Help <MakeHelp$Dir>.Comp.!Help
+/<MakeHelp$Dir>.Mc
+CloseWin

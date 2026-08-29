@@ -1,0 +1,20 @@
+OpenWin Compress Tertis Data
+Echo 3DPicDat
+	ScorPress <Tetris$Dir>Compress.3DPicDat <Tetris$Dir>!Tertis.Data.FootBall
+Echo Agl
+	ScorPress <Tetris$Dir>Compress.Agl <Tetris$Dir>Data.Agl
+Echo AllMods
+	ScorPress <Tetris$Dir>Compress.AllMods <Tetris$Dir>!Tertis.Data.AllMods
+Echo Chars
+	ScorPress <Tetris$Dir>Compress.Chars <Tetris$Dir>Data.Chars
+Echo GameScDat
+	ScorPress <Tetris$Dir>Compress.GameScDat <Tetris$Dir>Data.GameScDat
+Echo MainPic
+	ScorPress <Tetris$Dir>Compress.MainPic <Tetris$Dir>Data.MainPic
+Echo SpriteDatA
+	ScorPress <Tetris$Dir>Compress.SpriteDatA <Tetris$Dir>!Tertis.Data.BindleOne
+Echo SpriteDatB
+	ScorPress <Tetris$Dir>Compress.SpriteDatB <Tetris$Dir>!Tertis.Data.BindleTwo
+Echo StartPic
+	ScorPress <Tetris$Dir>Compress.StartPic <Tetris$Dir>Data.StartPic
+CloseWin

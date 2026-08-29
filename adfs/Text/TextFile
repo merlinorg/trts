@@ -1,0 +1,23 @@
+Real:
+ 'X' active more obvious
+ F6 documented + fixed
+ Saveable default sound/music/volume
+ New level orders
+ Slower overall
+ Slow down instructions
+ ->desktop
+ Return screensize to as-called
+Ish:
+ Pause during drop line (and more)
+ Key shortcuts in redefine keys.
+ New sounds?
+ Only create window when necessary
+ More remove lines
+No:
+ New decent sprite
+ More xciting rolling intro
+ Alter green man
+New:
+ Ret -> Lazy bastige
+Warn:
+ Saves high-scores on new ex-max; should load, check, then save.

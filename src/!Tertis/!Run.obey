@@ -1,0 +1,16 @@
+|
+| !Run for Tertis
+| )C( Copywrong 1951 SICK
+|
+Set Tertis$Dir <Obey$Dir>.
+IconSprites <Tertis$Dir>!Sprites
+
+|
+| Try and allocate 512k application memory and 160k screen memory
+|
+/<Tertis$Dir>Memory
+
+|
+| Run the game.
+|
+/<Tertis$Dir>!RunImage

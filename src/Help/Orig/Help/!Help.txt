@@ -1,0 +1,338 @@
+
+
++'Tertis' v2.05
+
++by Tracy of SICK with a tad of code from t'other two
+
++all rights reserved
++this software copyright © 1993 SICK
++(Merlin Hughes, Conrad Hughes & Andrew Block)
+
++23 November 1993
+
++-o-
+
+This application is Rhubarbware [TM]; not public domain. Please consult the license near the end of this file.
+
+To whom it may concern, the scrolly message is now politically correct, for want of a better term.
+
+If you think the blocks look awful, click on 'Alternative' in the options window.
+
+Do not archive this game to save space, you probably won't.
+
+SICK are the Slightly Intelligent Crazy Rosebi, and this is the storyline.
+
+Tertis is a silly game, invented by some Russian blokes. (You know the sort; shifty characters, who like murdering innocent lines).
+
+This is my version.
+
++-o-
+
+You; Will 'Tertis' Robinson, Dublin-based bricklayer, have been selected by the 'Cause Of the Freely Federated Evil Eliminators' to remove the threat of universal destruction posed by the nasty and totally evil Brikkies.
+
+It is your job to stop the nasty and totally evil Brikkies from reaching the top of the universe by using your vicious Mega-Brikkie-Controlo-Manipulato-Wipethemoutiftheymakealineo Gun to control and manipulate them, and wipe them out if they make a line.
+
+This may seem an easy task, but they are under the control of the nasty and totally evil Zantos, from his headquarters on planet Sesame, and he doesn't like you very much, because he is nasty and totally evil, and is aided and abetted by the nasty and totally evil Monster Minds, under the control of the nasty and totally evil Decepticon, from his headquarters on planet Diplodoria and so it is not as easy a task as it would seem to be because they are all very nasty and totally evil.
+
++-o-
+
+Version 2.05 has a politically correct scrolly message. PC. PC. Yeah yeah.
+
+There are also a couple of other features fixed.
+
++-o-
+
+Tertis should return to the Desktop correctly. As always, however, you would be advised to save any important data you are working on, before running the game.
+
+Tertis goes straight into the game when you double-click on the application. If you quit using the quit option (click on Q or press Q while on the main menu) it will return to the desktop, leaving an icon on the icon bar. Clicking on this icon will jump into the game again. To quit the application completely, select Quit from the menu on the Desktop icon.
+
+For the game to run successfully, it should be run from a NON-write protected filing system. Archiving it is a bit pointless as it will save almost no space and will be slower to load.
+
+Make sure to leave the disk in the drive throughout the game, if you run from floppy.
+
++-o-
+
+On the main screen:
+
+. Click on 'Play' or press space to play normally.
+. Click on '?' or press '?' to choose the options.
+. Click on 'X' or press 'X' to start on a higher level. You must have reached a certain level in a previous game to be able to start in on that level. Thus if you get to level 21, and that is the highest you have ever got to, you will only be able to start up on level 21 or lower in future. This level number is saved when you die.
+. Click on 'Q' or press 'Q' to quit Tertis.
+
++-o-
+
+Default game keys:
+
+:Left   - Keypad 4
+:Right  - Keypad 6
+:Rotate - Keypad 5
+:Drop   - Keypad 0
+
++-o-
+
+Function keys within the game:
+
+:f1  - Pause
+:f2  - Music on, off
+:f3  - Noise on, off
+:f4  - Next on, off
+:f6  - Skill level down (incompletely implemented)
+:f7  - Volume down
+:f8  - Volume up
+:f12 - Quit game
+:Esc - Quit game
+
++-o-
+
+What the options do:
+
+. Clicking on any of the 'key' buttons (left, right, etc.) highlights the button, and waits for you to choose a new key for that action. It cycles through all the keys from that one down, so you don't need to click again. Don't use function keys; they are already used for other options.
+:  Default: kp4, kp6, kp5, kp0
+
+. Show next toggles whether the next piece is displayed from the start of each new game. This can be toggled during the game itself, regardless.
+:  Default: on
+
+. Anticlockwise / clockwise toggles the direction pieces rotate.
+:  Default: anticlockwise
+
+. Skill level determines the skill level. Higher skill levels earn more points, but pieces drop faster, and more thingies happen on the later levels.
+:  Default: 1
+
+. Amazing effect is how much (if at all) the amazing effect [TM] affects you.
+:  Default: 0
+
+. Continuous toggles whether the game just gets progressively faster all the time, or operates on a level basis, where a certain number of lines dropped will move you up a level.
+:  Default: off
+
+. Alternative toggles which graphic set is used in the game.
+:  Default: off
+
+. Save options saves the options currently chosen to disk.
+
+. Done returns to the main menu.
+
++-o-
+
+For reference, here's a list of the major differences between version 2.05 and the last publically released version. There are probably quite a few I've forgotten.
+
+. The scrolly message has been done up, the instructions have been done up.
+
+. The game takes up less space in memory; 512k, and on disk; 256k.
+
+. The key to start a game on another level has been moved to 'X'.
+
+. Escape is now valid to abort level entry.
+
+. Any key is valid to skip high-score tables.
+
+. Space can be used in your three initials.
+
+. Your initials are accepted just as if you pressed return, a short time after you enter the third letter of your name. You can still hit delete during this delay to alter the initials.
+
+. Backspace is valid as well as delete.
+
+. The blue fade after a game can be skipped more easily.
+
+. For the benefit of Econet users, the high-score table has been altered to cope more pleasantly with multiple users of the same copy of Tertis. The high-score file is now updated on-disc, and is not just saved out of memory from each separate copy. This is by no means perfect, there is a very small chance that someone may lose out. I cannot fix this easily, as I do not have Econet, and as far as I am aware, Acorn supply no professional file-locking facilities. This does mean unfortunately, that floppy users will find that high-scores take marginally longer to save than previously.
+
+. For those of you who have got quite far, the level 35 limit on starting in on levels has been removed.
+
+. Lots of state (sound, keyboard) that is changed by the game, is restored on return to the desktop.
+
+. Volume controls (f7|f8) have been added.
+
+. At present, a *FX200 3 is executed while the game is active (for various technical sounding reasons); if possible, this will be removed some day. In the current state, this is more desirable than the alternative (if a soft-reset occurs, the module chain becomes inconsistent).
+
+. The feature that caused the game to crash when you won it, has been removed.
+
+. The entire application and screen memory allocation thing has been cleared up, so that the game will run in any situation, provided the sum of free application and screen memory is at least 512+160k. This can cause it to return to an unusual mode, if you entered it with less than 512k free application memory, but more than 160k screen memory; on exit, with Tertis now taking up 512k, there will not be enough memory to re-enter the previous memory-hungry mode.
+
+. Scoring has been revised. Score for dropping lines has been raised, dropping pieces reduced, and excessive use of the drop key increased. The overall result of this is that scores tend to be a lot larger, and so comparisons with old scores are not really valid. Use of old high-score tables is, as a result, deprecated. I've always wanted to use that word too.
+
+. The overall speed has been reduced. This makes the game a little bit easier. (Have you got to level 42 yet?)
+
+. Escape now quits a game.
+
+. The bugette when you quat a bonus level has been zapped, as has the one when you paused just before a bonus level.
+
++-o-
+
+Future versions of the game will probably have some of the following modifications implemented. If there are any other changes you would like made, please let me know.
+
+. Starting in on another level more obvious.
+
+. F6 (drop skill level) documented and fixed.
+
+. Default sound, music, and volume options saveable.
+
+. New level orders.
+
+. Title-screen instructions slower.
+
+. Option to jump to desktop during a game, and return later.
+
+. Fewer periods when pause/quit don't work.
+
+. Keyboard shortcuts during options selection.
+
+. New sounds.
+
+. Only create info-window when necessary.
+
+. More styles of line-removal.
+
+. New rolling intro.
+
+. Change green man.
+
+. New fonts.
+
+. New sprites.
+
+. Twintris. I have this, a two player version of Tertis, running at home. Someday I may incorporate it into the Tertis release. To bring it up to the current state of Tertis (it is based on rather an old version) will need a lot of work, so it will be at least a year before I think about this.
+
+. Spheretris.
+
++-o-
+
+None of the known .. features are fatal (I've done my best to remove all fatal features). Heres a list of the ones I know about. I probably won't end up fixing many of these as they are all a bit too rare and hard to reproduce; I've tried quite hard.
+
+. If you kill a line off the top of the screen, a few odd colors can appear in the red border. This is a result of the code that shades split blocks.
+:  (aesthetic, non-fatal)
+
+. Sometimes the pulsating stars in the background delete a bit of the next piece, if it is blue, or the blue bar graph. I know why this is, but still probably won't fix it.
+:  (aesthetic, non-fatal)
+
++-o-
+
+The main .. feature that I removed from the last released version, was the one when you won the game. Aside from the few hundred features that Simon Rooney, my chief play- tester, found during development (many thanks), the only other possible feature I ever heard about was when someone mentioned that Tertis crashed once on exit to the Desktop. As far as I can guess, this is one of the bugs in RISC OS, whereby if an application changes the screen memory size, RISC OS sometimes crashes on return to the desktop. There may also have been another small featurette which would have shown up when there was not much memory left but this will have gone with the new memory allocation system.
+
++-o-
+
+If you clock your VIDC at rates above 24MHz, the game will play at the wrong speed, and sound will be at the wrong pitch. As long as mode 13 (and 15 for the title screen) run at 24MHz, the game will be happy. The game performs SWI XEnhancer_Clock,0 on mode changes to accomodate this.
+
++-o-
+
+Nuff said! I hope you enjoy this! If you need to mail me, my address is at the bottom of this file.
+
++-o-
+
++Rhubarbware [TM]
+
++Rhubarbware is a non-registered trademark of
+
++the Slightly Intelligent Crazy Rosebi
++and Fluffy Rhubarb Information Systems
++(honest)
+
+
+This software is RhubarbWare, not Public Domain, so please read the following license carefully.
+
+What does RhubarbWare entail?
+
+RhubarbWare is licensed for free non-commercial public use and distribution, provided *ALL* files are included and *NO* profit is made from it. This means you can't charge for it or bundle it with another product, without express written permission of the author.
+
+Public domain libraries and such institutions may charge NO MORE THAN £1.00 for distribution on a medium as cheap as a double density disk, and NO MORE THAN £2.00 on a more expensive medium such as a high density disk. This limit includes all charges; post, packaging, and copying, and applies before any special discounts. It may NOT be distributed along with any other product which incurs a greater charge - such as a big magazine or more expensive disk - without my prior consent.
+
+NO OTHER CHARGES MAY BE MADE. If in doubt, try and contact me. What with my current lack of fixed abode, try electronic in preference to solid means.
+
+Should some person or company be found to be in breach of any of these conditions, I'll be mondo annoyed.
+
+NO part of any RhubarbWare may be distributed after modification without the author's express written permission.
+
+This product is supplied as is; there is no warranty for it. No warranty, expressed or implied, including but not limited to, the implied warranties of merchantability and fitness for a particular purpose, will be considered valid. The entire risk as to the quality and performance of the program is with you. You assume any costs that may emerge as a result of this product, it's use, misuse, abuse, or as a result of any other phenomenon associated it. If in doubt, blame the pixies. Not the nice little ones that sit around on toadstools playing whistles; no, the nasty evil malevolent pixies; the tiny green ones with black pointy beards, who invade our computer systems, casting their wicked spells and causing all of our problems.
+
+In no event will the copyright holders, or any other parties who distribute this product, be liable to you for damages, including any general, special, incidental or consequential damages arising out of the use of or inability to use this product (including, but not limited to, loss of data, or data being rendered inaccurate, or losses sustained by you or third parties, or a failure of the program to operate with any other programs).
+
+If you like this software, find it useful, or use it regularly, you might like to think about registering your copy with the author. This will help to promote further ventures into this and other exciting fields of programming and culinary development.
+
+To register, you must send the author either one stick of rhubarb [rheum palmatum] [rhabarb], or its equivalent in some representative medium.
+
+Rhubarb is a very delicate plant, so please treat it with great care and respect. Don't do anything insensitive to it, like posting it and all. It would be advisable to wrap any actual specimens of it up in a copy of your favourite recipe for rhubarb pie, scribbled on the back of a ten pound note, or its equivalent in your local currency. Please however, be aware of any regional export regulations governing the export and transport of this and other agricultural produce. The author will accept no responsibility for individual or group ignorance of any such laws, which may or may not lead to any punitive or non-punitive measures, including, but not limited to, fines, imprisonment, flogging, or even execution.
+
+The equivalent of one stick of rhubarb in some representative medium is defined as a picture, or any other representation of a stick of rhubarb, possibly including the leaf, on some medium that is readable with current technology. For example, a scribble on the back of a postcard of your local region or city could be correctly classified as the equivalent of a stick of rhubarb in some representative medium.
+
+RhubarbWare is perfect. Any unusual features are deliberate, and definitely have some purpose. Whether the author knows the purpose is irrelevant. Should you wish to tell the author of any features they have put in, or any additions you feel necessary, feel free to express your opinion. Please note however, that any useful or logical features or alterations already exist. Whether the author has included the ability to access these features or alterations is not pertinent.
+
+If you do not find this software useful, or find some other problem with reality, please feel free to notify the author of your reasons for feeling this way. If you include proof of affiliation with the Campaign to Stamp Out the Evil Pixies, you may find the author more agreeable.
+
+The author may or may not reply to any correspondence, and may even take relevant action, provided it does not directly lead to injury to any persons, alive, dead, or fictional. Unless, of course, they are hippos or evil nasty wicked malevolent pixies.
+
+Any software, ideas, or suggestions, are always appreciated. PLEASE, NO LAMERS OR COPIERS. If you have some great commercial software to share, THE AUTHOR DOES NOT WANT TO KNOW.
+
+In any correspondence, where relevant, please include details of what hardware and software you are running, your marital status, and what machine you use (along with any relevant associated information, for example height, eye colour, etc).
+
+Please adhere to all recommendations and requisites within this license. If you support RhubarbWare properly, you will be encouraging further pursuit of the RhubarbWare ideal. You will thus directly be improving the entire world; encouraging more and better, software, promoting a cleaner environment, and generally making better rhubarb pies all around.
+
++-o-
+
+If you think you have an evil pixie in your system, try baiting him with a gingerbread trap. Some wicked goblinry are invisible; these are particularly difficut to identify. Watch out for their distinctive markings and large ears.
+
++-o-
+
+Basically, feel free to copy and distribute this software; you may charge no more than £1.00 altogether if you distribute on a double density disk. If you want to charge more, delete this application; I don't write this for the benifit of other companies and individuals.
+
+Remember, I don't profit from this; why should you?
+
+Write to me if you wish; however I may not have time to reply.
+
++-o-
+
++The Future of Rhubarbware [TM]
+
+Sadly, Rhubarbware [TM] has, up to this point, been a dismal failure. Ignoring monetary donations, and regarding images of rhubarb (regardless of their accuracy and origin) as being imaginary, Rhubarbware [TM] has to date, amassed this author 1+3i (or, if you are an engineer, 1+3j) pieces of rhubarb. Summing these, one could produce the impure quaternion [2,3i+3j]. Should this subsequently be squared, the three-space quaternion [-14,12i+12j] can be produced. This result is indeed, very interesting. Sadly however, none of the donations were particularly square, so this phenomenon must be ignored.
+
+To attempt to alleviate the aforementioned lack of suitable recompense, some system of auto-registration may have to be introduced. The most promising system currently under consideration involves supplying free Sticky Buns [TM] with all copies of this product. The Rhubarbware [TM] license would be updated to stipulate that supplying such a Sticky Bun [TM] would be a mandatory requirement whenever any Rhubarbware [TM] product was copied. By carefully monitoring the Sticky Fingerprints [TM] produced by users of our Sticky Buns [TM], and using Advanced Computer Techniques [TM], we would hope to be able to PINPOINT BY NAME, all Rhubarbware [TM] users who are illicitly drinking cups of tea between the hours mentioned in RFC 3.12, paragraph 6. An Accurate Correlation [TM] between this illicit tea-drinking and the use of Rhubarbware [TM] would be generated using More Advanced Computer Techniques [TM], and from this, we would be able to divest ourselves of all garments and other such unsuitable parephenalia. Our Startling Mental Powers [TM] would then be able to operate free of all constraints (ignoring for the moment, any Limited Mental Capacities [TM]), and we would thus be able to detect Where You Are [TM], and What You Are Doing [TM].
+
+As you can see, we have a formidable system Ready For Action [TM].
+
+The future privacy of the world is at risk.
+
+Send us your Rhubarb, or face the consequences.
+
++-o-
+
+After August 1994, you may have to find out a new address; for the year however, you can catch me as follows.
+
+:Address:                     SICK,
+:                     Dept Lucid Fairytale,
+:                            XXXX X,
+:                      14 XXXXXXXXXX Park,
+:                           Dublin 6,
+:                             Eire.
+
+:Phone:                   +353-1-XXXXXX
+
+This should be prefixed by your country's international access code; ie 010-353-1-XXXXXX
+
+My e-mail addresses will last for a while. Well, a year.
+
+:Internet:             XXXXXX@XXXXX.XXX.XX
+:                     XXXXXXX@XXXX.XX.XXX.XX
+:                      XXXXXXX@XXXXX.XXX.XX
+:                     XXXXXXXX@XXXXX.XXX.XX
+:                      XXXXXXXX@XXXX.XXX.XX
+
+Contact me through my mum at:
+
+:Address:                 Merlin Hughes,
+:                      14 XXXXXXXXXX Park,
+:                        Harold's Cross,
+:                           Dublin 6W,
+:                             Eire.
+
+:Phone:                   +353-1-XXXXXX
+
++-o-
+
+If rhubarb does not lie within your vegetable garden, dig it up from an encyclopaedia, or failing that, replace it with an alternative known plant life, for example, a kiwi fruit.
+
++-o-
+
+#This release of Tertis is dedicated to Melanie, Simon, Sonia, and the sheepoids in their constant battle to save us from the hippo invasion.
+
++Bye
+
++Merlin.
+
++-o-

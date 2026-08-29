@@ -1,0 +1,70 @@
+   10 REM>LZ77Enc
+   20 ONERRORPRINTREPORT$;" at line ";ERL:END
+   30 
+   40 PROCcode_compress
+   50 OSCLI(". <CTest$SrcDir>")
+   60 INPUT"File? [Tst] "p$"Backref bits? [11] "C%
+   70 IFp$=""p$="Tst"
+   80 IFC%<>12C%=11
+   90 
+  100 SYS"OS_File",17,"<CTest$SrcDir>."+p$TO,,,,B%
+  110 DIMA%B%,D%B%+4+(B%+7>>3),E%4+256*8+(8<<C%)
+  120 SYS "OS_File",16,"<CTest$SrcDir>."+p$,A%,0
+  130 
+  140 K%=USRcompress
+  150 SYS "OS_File",10,"<CTest$OutDir>."+p$,&ffd,,D%,K%
+  160 
+  170 K%-=D%
+  180 PRINT'"File : ";p$
+  190 PRINT"OSize: ";B%;" bytes"
+  200 PRINT"CSize: ";K%;" bytes"
+  210 PRINT"%Red : ";(INT(1000*(B%-K%)/B%+0.5))/10;"%"
+  220 END
+  230 
+  240 DEFPROCcode_compress
+  250 LOCALle%,ad%,L%,pass,P%
+  260 le%=2048
+  270 DIMad%le%
+  280 L%=ad%+le%
+  290 FORpass=8TO10STEP2
+  300  P%=ad%
+  310  [OPTpass
+  320  .compress
+  330   STMFD13!,{14}
+  340   STRB1,[3],#1:MOV5,1,LSR#8:STRB5,[3],#1:MOV5,5,LSR#8:CMP2,#11:ADDEQ5,5,#128:STRB5,[3],#1
+  350   ADD4,4,#4:ADD5,4,#256*8:STMDB4,{5}:MOV6,#0
+  360  .l0
+  370   STMDB5!,{6}:CMP5,4:BGT l0
+  380   MOV5,#128:ADD1,1,0:LDRB6,[0],#1:STRB6,[3],#2:MOV6,0:SUB8,3,#1:STMFD13!,{8}
+  390  .lurp
+  400   LDRB8,[6]:MOV7,#1:LDR9,[4,8,LSL#3]:CMP9,#0:BEQ nf
+  410  .l1
+  420   LDMIA9,{8,9}:MOV10,7
+  430  .l2
+  440   LDRB11,[8,10]:LDRB12,[6,10]:CMP11,12:BNE nl
+  450   SUBS10,10,#1:BGT l2
+  460   SUB10,1,6:RSB11,2,#15:MOV12,#2:ADD11,12,12,LSL11:CMP10,11:MOVGT10,11:SUB14,6,8
+  470  .l3
+  480   ADD7,7,#1:LDRB11,[8,7]:LDRB12,[6,7]:CMP7,10:BGE nf
+  490   CMP11,12:BEQ l3
+  500  .nl
+  510   CMP9,#0:BNE l1
+  520  .nf
+  530   CMP7,#3:MOVLT7,#1:MOV12,7
+  540  .l5
+  550   MOV11,#1:SUB8,6,11,LSL2:CMP8,0:LDMLTDB4,{9}:ADDLT11,9,#8:STMLTDB4,{11}:BLT nofr
+  560   LDRB8,[8]:ADD8,4,8,LSL#3:LDMIA8,{9,11}:LDMIB9,{10}:STMIA8,{10,11}
+  570  .nofr
+  580   LDRB8,[6]:ADD8,4,8,LSL#3:LDMIA8,{10,11}:CMP10,#0:MOVEQ10,9:STMNEIB11,{9}:MOV11,9
+  590   STMIA8,{10,11}:MOV10,6:MOV11,#0:STMIA9,{10,11}:ADD6,6,#1:SUBS12,12,#1:BGT l5
+  600   SUBS9,7,#3:MVN9,9:ADDGE5,5,#256:SUBGE8,14,#1:ADDGE8,8,9,LSL2:LDRLTB8,[6,-7]:STRB8,[3],#1
+  610   MOVGE8,8,LSR#8:STRGEB8,[3],#1:MOVS5,5,LSR#1:SUB8,3,#9:BCS store
+  620   CMP6,1:BLT lurp
+  630   TST5,#15:MOVEQ5,5,LSR#4:TST5,#3:MOVEQ5,5,LSR#2:TST5,#1:MOVEQ5,5,LSR#1:MOV5,5,LSR#1
+  640  .store
+  650   LDMFD13,{8}:STRB5,[8]:STMIA13,{3}:MOV5,#128:CMP6,1:ADDLT3,3,#1:BLT lurp
+  660   MOV0,3:ADD13,13,#4
+  670   LDMFD13!,{15}^
+  680  ]
+  690 NEXT
+  700 ENDPROC

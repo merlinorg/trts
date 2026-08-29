@@ -1,0 +1,4 @@
+OpenWin Compress TertisCode
+	WimpSlot -min 2048K
+	ScorPress <Tetris$Dir>Code.TetrisCode <Tetris$Dir>!Tertis.Data.TertisCode 
+Closewin
