@@ -12,8 +12,12 @@
   h1 { margin: 0 0 .25rem; font-size: 1.8rem; }
   p { margin: .5rem 0; }
   a { color: #8cf; }
-  .emu { position: relative; width: 100%; aspect-ratio: 4 / 3; background: #000; margin: 1rem 0 .5rem; }
-  .emu iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .play { display: block; position: relative; margin: 1rem 0 .5rem; }
+  .play img { display: block; width: 100%; image-rendering: pixelated; }
+  .play span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    padding: .6rem 1.2rem; border-radius: .5rem; background: rgba(0,0,0,.75);
+    color: #fff; font-size: 1.25rem; font-weight: 600; white-space: nowrap; }
+  .play:hover span { background: #2a6fdb; }
   .small { font-size: .875rem; color: #999; }
 </style>
 </head>
@@ -25,21 +29,16 @@
   BBC BASIC V with inline ARM2 assembler, recovered in 2026 from backups of a
   1990s SCSI drive.</p>
 
-  <div class="emu">
-    <iframe
-      src="https://archi.medes.live/#disc=https://merlinorg.github.io/trts/tertis.adf&amp;autoboot=desktop%20filer_run%20adfs::0.$.!Tertis&amp;ff=14400"
-      title="Tertis running in Archimedes Live"
-      allow="fullscreen; autoplay; gamepad"
-      allowfullscreen></iframe>
-  </div>
-  <p class="small">Click the emulator to give it the keyboard and mouse.
-  <a href="https://archi.medes.live/#disc=https://merlinorg.github.io/trts/tertis.adf&amp;autoboot=desktop%20filer_run%20adfs::0.$.!Tertis&amp;ff=14400">Open
-  in a full tab</a> ·
-  <a href="tertis.adf" download>Download the disc image</a> ·
+  <a class="play" href="https://archi.medes.live/#disc=https://merlinorg.github.io/trts/tertis.adf&amp;autoboot=desktop%20filer_run%20adfs::0.$.!Tertis&amp;ff=14400">
+    <img src="tertis.png" alt="Tertis running on an emulated Acorn Archimedes">
+    <span>▶ Play in your browser</span>
+  </a>
+  <p class="small">Runs in <a href="https://archi.medes.live/">Archimedes
+  Live!</a>, a web build of Arculator, on an A3000 with RISC OS 3.
+  Click the emulator to give it the keyboard and mouse.
+  <br><a href="tertis.adf" download>Download the disc image</a> ·
   <a href="https://github.com/merlinorg/trts">Source on GitHub</a></p>
 
-  <p class="small">Emulation by <a href="https://archi.medes.live/">Archimedes
-  Live!</a>, a web build of Arculator. Tertis is GPL-3.0-or-later.</p>
 </main>
 </body>
 </html>
