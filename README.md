@@ -2,6 +2,8 @@
 
 ![The !Tertis game](tertis.png)
 
+**[Play it in your browser](https://merlinorg.github.io/trts/)**
+
 `!Tertis` v2.05 is an Acorn Archimedes game, © 1993 SICK ("the Slightly
 Intelligent Crazy Rosebi"): Merlin Hughes, Conrad Hughes and Andrew
 Block of Dublin, Ireland, the crew behind

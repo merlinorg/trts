@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tertis — a 1993 Acorn Archimedes game by SICK</title>
+<meta name="description" content="Play !Tertis, a 1993 Acorn Archimedes game by SICK, in your browser.">
+<meta property="og:image" content="https://merlinorg.github.io/trts/tertis.png">
+<style>
+  body { margin: 0; background: #111; color: #ddd; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 1024px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { margin: 0 0 .25rem; font-size: 1.8rem; }
+  p { margin: .5rem 0; }
+  a { color: #8cf; }
+  .emu { position: relative; width: 100%; aspect-ratio: 4 / 3; background: #000; margin: 1rem 0 .5rem; }
+  .emu iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .small { font-size: .875rem; color: #999; }
+</style>
+</head>
+<body>
+<main>
+  <h1>!Tertis</h1>
+  <p>An Acorn Archimedes game, © 1993 SICK (“the Slightly Intelligent Crazy
+  Rosebi”): Merlin Hughes, Conrad Hughes and Andrew Block of Dublin, Ireland.
+  BBC BASIC V with inline ARM2 assembler, recovered in 2026 from backups of a
+  1990s SCSI drive.</p>
+
+  <div class="emu">
+    <iframe
+      src="https://archi.medes.live/#disc=https://merlinorg.github.io/trts/tertis.adf&amp;autoboot=desktop%20filer_run%20adfs::0.$.!Tertis&amp;ff=14400"
+      title="Tertis running in Archimedes Live"
+      allow="fullscreen; autoplay; gamepad"
+      allowfullscreen></iframe>
+  </div>
+  <p class="small">Click the emulator to give it the keyboard and mouse.
+  <a href="https://archi.medes.live/#disc=https://merlinorg.github.io/trts/tertis.adf&amp;autoboot=desktop%20filer_run%20adfs::0.$.!Tertis&amp;ff=14400">Open
+  in a full tab</a> ·
+  <a href="tertis.adf" download>Download the disc image</a> ·
+  <a href="https://github.com/merlinorg/trts">Source on GitHub</a></p>
+
+  <p class="small">Emulation by <a href="https://archi.medes.live/">Archimedes
+  Live!</a>, a web build of Arculator. Tertis is GPL-3.0-or-later.</p>
+</main>
+</body>
+</html>
